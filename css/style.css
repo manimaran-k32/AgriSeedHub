@@ -1,0 +1,460 @@
+/* Custom Styling for Agri Seed Hub */
+:root {
+    --primary: #1e4620; /* Dark forest green */
+    --primary-light: #2d6632;
+    --primary-glow: rgba(45, 102, 50, 0.15);
+    --secondary: #d68c2d; /* Warm harvest amber */
+    --secondary-hover: #b8731d;
+    --dark: #121f13; /* Very dark green/black */
+    --light: #f4f7f4; /* Off-white green tint */
+    --white: #ffffff;
+    --gray: #6c757d;
+    --border-color: #e0eae0;
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    font-family: var(--font-sans);
+    background: linear-gradient(rgba(244, 247, 244, 0.93), rgba(244, 247, 244, 0.93)), 
+                url('../images/hero-bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: var(--dark);
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Typography styling */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* Custom Navbar */
+.navbar-custom {
+    background-color: rgba(30, 70, 32, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    padding: 0.8rem 1rem;
+}
+
+.navbar-custom .navbar-brand {
+    font-weight: 800;
+    color: var(--white) !important;
+    letter-spacing: 0.5px;
+}
+
+.navbar-custom .navbar-brand span {
+    color: var(--secondary);
+}
+
+.navbar-custom .nav-link {
+    color: rgba(255, 255, 255, 0.8) !important;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    padding: 0.5rem 1rem;
+}
+
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: var(--secondary) !important;
+}
+
+/* Premium Buttons */
+.btn-primary-custom {
+    background-color: var(--primary);
+    border-color: var(--primary);
+    color: var(--white);
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-light);
+    border-color: var(--primary-light);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px var(--primary-glow);
+}
+
+.btn-secondary-custom {
+    background-color: var(--secondary);
+    border-color: var(--secondary);
+    color: var(--white);
+    font-weight: 600;
+    padding: 0.6rem 1.5rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.btn-secondary-custom:hover {
+    background-color: var(--secondary-hover);
+    border-color: var(--secondary-hover);
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(214, 140, 45, 0.25);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, rgba(30, 70, 32, 0.9), rgba(18, 31, 19, 0.95)), url('../images/hero-bg.jpg') no-repeat center center/cover;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    padding: 4rem 0;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-title span {
+    color: var(--secondary);
+}
+
+/* Cards & Components */
+.card-custom {
+    border: none;
+    border-radius: 12px;
+    background: var(--white);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+.card-custom .card-header {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.2rem;
+    font-weight: 600;
+}
+
+/* Dashboard Styles */
+.dashboard-card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.04);
+    transition: all 0.25s cubic-bezier(0.165, 0.84, 0.44, 1);
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.dashboard-card.clickable-card {
+    cursor: pointer;
+    user-select: none;
+}
+
+.dashboard-card.clickable-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+}
+
+.dashboard-card.clickable-card:active {
+    transform: translateY(-2px) scale(1.00);
+}
+
+.dashboard-card .card-icon {
+    font-size: 3rem;
+    position: absolute;
+    right: 15px;
+    bottom: 10px;
+    opacity: 0.22;
+    transition: all 0.3s ease;
+}
+
+.dashboard-card.clickable-card:hover .card-icon {
+    opacity: 0.38;
+    transform: scale(1.15) rotate(-5deg);
+}
+
+.dashboard-card .card-click-hint {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(0, 0, 0, 0.18);
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-top: 8px;
+    transition: all 0.2s ease;
+}
+
+.dashboard-card.clickable-card:hover .card-click-hint {
+    background: rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+}
+
+.card-primary-gradient {
+    background: linear-gradient(135deg, #1e4620, #2d6632);
+}
+
+.card-amber-gradient {
+    background: linear-gradient(135deg, #d68c2d, #f0ad4e);
+}
+
+.card-info-gradient {
+    background: linear-gradient(135deg, #17a2b8, #31d2f2);
+}
+
+.card-success-gradient {
+    background: linear-gradient(135deg, #198754, #20c997);
+}
+
+.card-danger-gradient {
+    background: linear-gradient(135deg, #dc3545, #ea868f);
+}
+
+.card-teal-gradient {
+    background: linear-gradient(135deg, #0f766e, #14b8a6);
+}
+
+/* Dashboard Modal Dialog Customizations */
+.modal-dashboard .modal-header {
+    border-bottom: none;
+    padding: 1.25rem 1.5rem;
+}
+
+.modal-dashboard .modal-body {
+    padding: 1.5rem;
+    background-color: #fcfdfc;
+}
+
+.modal-dashboard .table th {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+    color: #495057;
+    background-color: #f1f5f1;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.modal-dashboard .table td {
+    font-size: 0.88rem;
+    vertical-align: middle;
+}
+
+.summary-pill-box {
+    background: #ffffff;
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 0.85rem 1.15rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+}
+
+/* Forms styling */
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 0.25rem var(--primary-glow);
+}
+
+/* Custom Table */
+.table-custom {
+    border-collapse: separate;
+    border-spacing: 0 8px;
+}
+
+.table-custom tr {
+    background-color: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.01);
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+
+.table-custom tr:hover {
+    transform: scale(1.005);
+}
+
+.table-custom th {
+    background-color: transparent !important;
+    border: none !important;
+    color: var(--gray);
+    font-weight: 600;
+    padding: 1rem;
+}
+
+.table-custom td {
+    padding: 1.2rem 1rem;
+    border: none !important;
+}
+
+.table-custom td:first-child, .table-custom th:first-child {
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.table-custom td:last-child, .table-custom th:last-child {
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Footer styling */
+footer {
+    background-color: var(--dark);
+    color: rgba(255, 255, 255, 0.7);
+    padding: 3rem 0 1.5rem 0;
+    margin-top: auto;
+}
+
+footer h5 {
+    color: var(--white);
+    margin-bottom: 1.5rem;
+}
+
+footer a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+footer a:hover {
+    color: var(--secondary);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-light);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* Mobile responsive fixes */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+}
+
+/* Speed up Bootstrap modal open transitions */
+.modal.fade .modal-dialog {
+    transition: transform 0.1s ease-out !important;
+}
+.modal-backdrop.fade {
+    transition: opacity 0.05s linear !important;
+}
+
+/* Extra mobile-first viewport optimizations (for small viewports like iPhones/Android) */
+@media (max-width: 576px) {
+    body {
+        font-size: 14px;
+    }
+    .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    .card-custom {
+        margin-bottom: 0.8rem;
+    }
+    .modal-dialog {
+        margin: 0.5rem;
+        max-width: 95%;
+    }
+}
+
+/* Dashboard Interactive Category Tabs & Explorer */
+.dashboard-nav-pills .nav-link {
+    color: #495057;
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 0.6rem 1.1rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.2s ease-in-out;
+    margin-right: 0.4rem;
+    margin-bottom: 0.4rem;
+    display: inline-flex;
+    align-items: center;
+}
+
+.dashboard-nav-pills .nav-link:hover {
+    background-color: #e8f5e9;
+    color: var(--primary);
+    border-color: #c8e6c9;
+    transform: translateY(-2px);
+}
+
+.dashboard-nav-pills .nav-link.active {
+    background: linear-gradient(135deg, var(--primary), var(--primary-light)) !important;
+    color: #ffffff !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 4px 12px rgba(30, 70, 32, 0.25);
+}
+
+.dashboard-nav-pills .nav-link .badge {
+    margin-left: 8px;
+    font-size: 0.75rem;
+    padding: 0.25em 0.6em;
+}
+
+.avatar-badge {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #fff;
+    background: linear-gradient(135deg, #1e4620, #2d6632);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.card-quick-stat {
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+    background: #ffffff;
+    padding: 1rem 1.25rem;
+    transition: all 0.25s ease;
+}
+
+.card-quick-stat:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    transform: translateY(-3px);
+}
+
+.table-explorer-header {
+    background: #f8faf8;
+    border-bottom: 2px solid #e2ece2;
+    padding: 1rem 1.25rem;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.pulse-badge {
+    animation: pulseGlow 1.8s infinite;
+}
+
+@keyframes pulseGlow {
+    0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7); }
+    70% { transform: scale(1.05); box-shadow: 0 0 0 8px rgba(220, 53, 69, 0); }
+    100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+}
+
